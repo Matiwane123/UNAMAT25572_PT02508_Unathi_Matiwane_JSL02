@@ -2,8 +2,8 @@
 
 ## My Setup and Prerequisite
 
-1.       I’ve already corrected my HTML and CSS foundation from the previous project to ensure consistency.
-2.       I reviewed the user stories for this project so I know exactly what features I need to deliver.
+1.I’ve already corrected my HTML and CSS foundation from the previous project to ensure consistency.
+2.I reviewed the user stories for this project so I know exactly what features I need to deliver.
 
 ## Project Overview
 
